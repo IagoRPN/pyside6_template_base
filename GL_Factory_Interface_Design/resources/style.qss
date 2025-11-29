@@ -1,0 +1,257 @@
+QMainWindow {
+    background-color: rgb(57, 57, 57);
+}
+
+QWidget#centralwidget {
+    background-color: transparent;
+}
+
+QWidget#debugView {
+    background-color: transparent; 
+}
+
+/* QPushButton */
+QPushButton {
+    background-color: rgb(125, 125, 200);
+    border: 1px solid rgb(0,0,0);
+    border-radius: 10px;
+    padding: 0px;
+    margin: 0px;
+}
+
+QPushButton:hover {
+    background-color: rgb(85, 160, 250);
+}
+
+QPushButton#wifiStatus,
+QPushButton#printerStatus,
+QPushButton#jigStatus {
+    background-color: rgb(57, 57, 57);
+}
+
+/* QFrame */
+QFrame {
+    background-color: transparent;
+    border: none;
+}
+
+QFrame#frameTopBar,
+QFrame#frameBottomBar {
+    background-color: rgb(25, 25, 25);
+}
+
+QFrame#mainFrameDebug {
+    background-color: transparent;
+}
+
+QFrame#frameDebug,
+QFrame#frameDebugCmd {
+    background-color: rgb(25,25,25);
+    padding: 0px 10px;
+    color: rgb(200, 200, 200);
+    border: 1px solid rgb(255,255,255);
+    border-radius: 10px;
+}
+
+QFrame#frame,
+QFrame#frame_1,
+QFrame#frame_2,
+QFrame#frame_3,
+QFrame#frame_factory,
+QFrame#frameFactoryHandler,
+QFrame#frameResetFlags,
+QFrame#frameTesting {
+    background-color: rgb(40, 40, 40);
+    padding: 10px;
+    border: 1px solid rgb(230,230,230);
+    color: rgb(0,0,0);
+    border-radius: 10px;
+}
+
+QFrame#frameStatus {
+    background-color: rgb(10, 10, 10);
+    padding: 0px;
+    border: none;
+    color: rgb(0,0,0);
+    border-radius: 5px;
+}
+QFrame#framePulsesGraphic {
+    border: none;
+    padding: 0px;
+    background-color: transparent;
+}
+
+QFrame#frame_jig_00,
+QFrame#frame_jig_01,
+QFrame#frame_jig_02,
+QFrame#frame_jig_03,
+QFrame#frame_jig_10,
+QFrame#frame_jig_11,
+QFrame#frame_jig_12,
+QFrame#frame_jig_13,
+QFrame#frame_jig_20,
+QFrame#frame_jig_21,
+QFrame#frame_jig_22,
+QFrame#frame_jig_23, 
+QFrame#frame_jig_30, 
+QFrame#frame_jig_31, 
+QFrame#frame_jig_32, 
+QFrame#frame_jig_33, 
+QFrame#frame_jig_40, 
+QFrame#frame_jig_41, 
+QFrame#frame_jig_42, 
+QFrame#frame_jig_43, 
+QFrame#frame_jig_50, 
+QFrame#frame_jig_51, 
+QFrame#frame_jig_52, 
+QFrame#frame_jig_53, 
+QFrame#frame_jig_60, 
+QFrame#frame_jig_61, 
+QFrame#frame_jig_62, 
+QFrame#frame_jig_63
+{
+    background-color: rgb(55, 55, 55);
+    padding: 0px;
+    border: none;
+}
+
+/* QLineEdit */
+QLineEdit {
+    background-color: rgb(57, 57, 57);
+    padding: 0px 10px;
+    margin: 0px;
+    border: 1px solid rgb(230, 230, 230);
+    color: rgb(230, 230, 230);
+    border-radius: 10px;
+}
+
+QLineEdit:focus,
+QLineEdit:hover {
+    border: 2px solid rgb(230, 230, 230);
+}
+
+/* QComboBox */
+QComboBox {
+    background-color: rgb(57, 57, 57);
+    color: rgb(255,255,255);
+    margin: 0px 5px 0px 0px;
+    padding: 0px 10px;
+    border: 1px solid rgb(230,230,230);
+    border-radius: 10px;
+}
+
+QComboBox:hover,
+QComboBox:focus {
+    border: 2px solid rgb(230, 230, 230);
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 20px;
+    border-left: 1px solid black;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+
+QComboBox::down-arrow {
+    image: url(:/icons/arrow_down.svg); 
+    width: 12px;
+    height: 12px;
+}
+
+QComboBox QAbstractItemView {
+    border: 1px solid #777;
+    background-color: #222;
+    selection-background-color: #0078D7;
+    color: white;
+}
+
+QComboBox QAbstractItemView::item {
+    padding: 5px;
+}
+
+QComboBox QAbstractItemView::item:selected {
+    background-color: #0078D7;
+    color: white;
+}
+
+/* QGroupBox */
+QGroupBox { 
+    border: none;
+}
+
+/* QLabel */
+QLabel {
+    background-color: rgba(11, 49, 11, 1);
+    margin: 0px;
+    padding: 2px;
+    border: 1px solid #c3ccdf;
+    color: rgb(0,0,0);
+    border-radius: 10px;
+}
+
+QLabel#labelConnectPrinter,
+QLabel#labelConnectJig,
+QLabel#labelLogin,
+QLabel#labelPageName,
+QLabel#labelSelectedModel,
+QLabel#labelYear,
+QLabel#labelOwner,
+QLabel#labelInfoJiga,
+QLabel#labelSegger,
+QLabel#labelSerialConnect
+{
+    background-color: transparent;
+    margin: 0px;
+    padding: 0px;
+    border: none;
+    color: rgb(255,255,255);
+    border-radius: 0px;
+}
+
+QLabel#lblCh1,
+QLabel#lblCh2,
+QLabel#lblCh1Min,
+QLabel#lblCh2Min,
+QLabel#lblCh1Max,
+QLabel#lblCh2Max {
+    background-color: rgb(0, 100, 0);
+    margin: 0px;
+    padding: 2px;
+    border: 1px solid rgb(0,0,0);
+    color: rgb(255,255,255);
+    border-radius: 10px;
+}
+
+/* QMessageBox */
+QMessageBox {
+    background-color: #23272e;
+    border-radius: 10px;
+}
+QMessageBox QLabel {
+    background-color: transparent;
+    color: #f8f8f2;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 0 8px 0;
+    border: none;
+}
+QMessageBox QPushButton {
+    background-color: rgb(125, 125, 200);
+    color: #23272e;
+    border-radius: 6px;
+    padding: 8px 24px;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 12px 8px 8px 8px;
+    border: none;
+}
+QMessageBox QPushButton:hover {
+    background-color: rgb(85, 160, 250);
+}
+
+QScrollArea {
+    background-color: rgb(40,40,40);
+    border: 1px solid rgb(230,230,230);
+}

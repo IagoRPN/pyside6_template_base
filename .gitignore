@@ -1,0 +1,20 @@
+#py cache
+gui/widgets/__pycache__/
+app/__pycache__/
+gui/pages/__pycache__/
+gui/windows/main_window/__pycache__/
+gui/__pycache__/
+gui/windows/__pycache__/
+
+#json files
+*.json
+app/config.json
+*.csv
+
+
+GLPrinter/
+build/
+dist/
+jig/__pycache__/
+__pycache__/
+.venv/

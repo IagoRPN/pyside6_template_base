@@ -1,0 +1,28 @@
+<RCC>
+  <qresource prefix="icons">
+    <file>arrow_down.svg</file>
+    <file>arrow-right.svg</file>
+    <file>icon_gl.ico</file>
+    <file>icon_home.svg</file>
+    <file>icon_jig.svg</file>
+    <file>icon_laser.svg</file>
+    <file>icon_menu.svg</file>
+    <file>icon_no_plug.svg</file>
+    <file>icon_no_serial.svg</file>
+    <file>icon_no_wifi.svg</file>
+    <file>icon_plug.svg</file>
+    <file>icon_printer.svg</file>
+    <file>icon_reset.svg</file>
+    <file>icon_router.svg</file>
+    <file>icon_serial.svg</file>
+    <file>icon_settings.svg</file>
+    <file>icon_shipment.svg</file>
+    <file>icon_wifi.svg</file>
+    <file>icon_balance.svg</file>
+    <file>icon_repair.svg</file>
+    <file>icon_search.svg</file>
+  </qresource>
+  <qresource prefix="stylesheet">
+    <file>style.qss</file>
+  </qresource>
+</RCC>

@@ -1,0 +1,12 @@
+[submodule "gl_server_http_api"]
+	path = gl_server_http_api
+	url = https://github.com/Group-Link-Eng/gl_server_http_api
+	branch = development/device_flags
+[submodule "gl_serial_api"]
+	path = gl_serial_api
+	url = https://github.com/Group-Link-Eng/gl_serial_api
+	branch = development/serial_functions
+[submodule "GL_Factory_Interface_Design"]
+	path = GL_Factory_Interface_Design
+	url = https://github.com/Group-Link-Eng/GL_Factory_Interface_Design
+	branch = main
